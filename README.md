@@ -41,30 +41,50 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 ## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+💡 Frontend Usage Notes
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Provide one-tap SOS button on the main screen (use the Geolocation API).
 
-### Code Splitting
+On SOS send, call backend POST /api/sos and show immediate confirmation + countdown and contact list.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Show live status updates and allow manual cancellation.
 
-### Analyzing the Bundle Size
+Display first-aid advice modal returned from AI endpoint.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+🛡️ Security & Privacy
 
-### Making a Progressive Web App
+Passwords must be stored hashed (bcrypt recommended).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Use HTTPS in production.
 
-### Advanced Configuration
+Verify and validate all location and user-submitted inputs.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Implement rate limiting and logging for emergency endpoints.
 
-### Deployment
+🧪 Testing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Use Postman or Insomnia to test APIs.
 
-### `npm run build` fails to minify
+Add unit tests for critical services (auth, SOS dispatch) using Jest / Supertest.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Add E2E tests for critical user flows using Cypress (optional).
+
+♻️ Deployment (short)
+
+Backend: host on Render / Heroku / DigitalOcean; connect to managed MySQL (AWS RDS / PlanetScale).
+
+Frontend: deploy to Netlify / Vercel.
+
+Add CI/CD pipeline (GitHub Actions) to run lint, tests, and deploy on push to main.
+
+🤝 Contributing
+
+Fork the repo
+
+Create a feature branch: git checkout -b feat/my-feature
+
+Commit changes: git commit -m "feat: add ..."
+
+Push and create a Pull Request
+
+Please open issues for bugs or feature requests. Add tests for new features. moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
