@@ -1,0 +1,25 @@
+.history-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.history-card {
+  background: #fff;
+  border-left: 6px solid #4caf50;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.history-card h3 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.history-card p {
+  margin: 4px 0;
+  color: #555;
+}
